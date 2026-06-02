@@ -1,0 +1,5 @@
+# Dependencias dos scripts de teste dos provedores de IA.
+# Instale com:  pip install -r requirements.txt
+
+openai==2.38.0        # usada por NVIDIA NIM, Groq, Cerebras e OpenRouter
+google-genai==2.6.0   # usada pelo Google AI Studio (Gemini)
